@@ -1,0 +1,43 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: root-service-api
+  namespace: sirius
+spec:
+  selector:
+    app: myroot-api
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+
+
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: root-service-info
+  namespace: sirius
+spec:
+  selector:
+    app: myroot-info
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: root-service-login
+  namespace: sirius
+spec:
+  selector:
+    app: myroot-login
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
